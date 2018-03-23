@@ -9,15 +9,14 @@ from [electroncash.org](https://electroncash.org/downloads/3.1.6/win-linux/Elect
 from [GitHub](https://github.com/fyookball/keys-n-hashes/tree/master/sigs-and-sums/3.1.6/win-linux)
 
 ###  2. Verify sha256 digest hash
-On `cmd` line run a command,
+Download and install [7-zip](https://www.7-zip.org/download.html) software.
 
-    type SHA256sum.ElectronCash-3.1.6.exe.txt & certUtil -hashfile ElectronCash-3.1.6.exe sha256
-should confirm that both SHA256 hashes are identical,
+Right click on `ElectronCash-3.1.6.exe` and calculate sha256, which should be identical to that in `SHA256sum.ElectronCash-3.1.6.exe.txt` text file.
 
-    f47cef242e9cbada02acd9d2487a12d3bf23b5ccbe2c7dbf3fcd082bad970a3f  ElectronCash-3.1.6.exe
-    SHA256 hash of ElectronCash-3.1.6.exe:
-    f47cef242e9cbada02acd9d2487a12d3bf23b5ccbe2c7dbf3fcd082bad970a3f
-    CertUtil: -hashfile command completed successfully.
+![](https://github.com/mpapec/docs/blob/master/sha256_1.png)
+
+![](https://github.com/mpapec/docs/blob/master/sha256_2.png)
+
 
 ### 3. Verify author signature of executable file (optional step)
 
