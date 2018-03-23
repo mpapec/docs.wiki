@@ -1,5 +1,5 @@
 
-### Get all the files needed for verification
+### 1. Get all the files needed for verification
 
     https://electroncash.org/downloads/3.1.6/win-linux/ElectronCash-3.1.6.exe
 from [electroncash.org](https://electroncash.org/downloads/3.1.6/win-linux/ElectronCash-3.1.6.exe), and 
@@ -8,9 +8,7 @@ from [electroncash.org](https://electroncash.org/downloads/3.1.6/win-linux/Elect
     ElectronCash-3.1.6.exe.sig
 from [GitHub](https://github.com/fyookball/keys-n-hashes/tree/master/sigs-and-sums/3.1.6/win-linux)
 
-Optionally, you can install [gpg4win](https://www.gpg4win.org/) for verification of author digital signature.
-
-###  Verify sha256 digest hash
+###  2. Verify sha256 digest hash
 On `cmd` line run a command,
 
     type SHA256sum.ElectronCash-3.1.6.exe.txt & certUtil -hashfile ElectronCash-3.1.6.exe sha256
@@ -21,7 +19,9 @@ should confirm that both SHA256 hashes are identical,
     f47cef242e9cbada02acd9d2487a12d3bf23b5ccbe2c7dbf3fcd082bad970a3f
     CertUtil: -hashfile command completed successfully.
 
-### Verify author signature of executable file
+### 3. Verify author signature of executable file (optional step)
+
+Download and install [gpg4win](https://www.gpg4win.org/) (gnupg for windows).
 
 Download a public key from [GitHub](https://raw.githubusercontent.com/fyookball/keys-n-hashes/master/pubkeys/jonaldkey2.txt) and import it into gpg keychain,
 
