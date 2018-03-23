@@ -4,12 +4,14 @@
     https://electroncash.org/downloads/3.1.6/win-linux/ElectronCash-3.1.6.exe
 from [electroncash.org](https://electroncash.org/downloads/3.1.6/win-linux/ElectronCash-3.1.6.exe)
 
-    SHA256sum.ElectronCash-3.1.6.exe.txt and ElectronCash-3.1.6.exe.sig
+    SHA256sum.ElectronCash-3.1.6.exe.txt
+    ElectronCash-3.1.6.exe.sig
 from [GitHub](https://github.com/fyookball/keys-n-hashes/tree/master/sigs-and-sums/3.1.6/win-linux)
 
 Optionally, you can install [gpg4win](https://www.gpg4win.org/) for verification of author digital signature.
 
 ###  Verify sha256 digest hash
+On `cmd` line run a command,
 
     type SHA256sum.ElectronCash-3.1.6.exe.txt & certUtil -hashfile ElectronCash-3.1.6.exe sha256
 should confirm that both SHA256 hashes are identical,
