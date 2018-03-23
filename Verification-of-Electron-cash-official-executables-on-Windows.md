@@ -2,7 +2,7 @@
 ### Get all the files needed for verification
 
     https://electroncash.org/downloads/3.1.6/win-linux/ElectronCash-3.1.6.exe
-from [electroncash.org](https://electroncash.org/downloads/3.1.6/win-linux/ElectronCash-3.1.6.exe)
+from [electroncash.org](https://electroncash.org/downloads/3.1.6/win-linux/ElectronCash-3.1.6.exe), and 
 
     SHA256sum.ElectronCash-3.1.6.exe.txt
     ElectronCash-3.1.6.exe.sig
